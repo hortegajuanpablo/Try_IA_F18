@@ -1,0 +1,219 @@
+!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA desde la Cuna: Alfabetización Temprana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3 {
+            font-family: 'Outfit', sans-serif;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-active .accordion-content {
+            max-height: 200px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden bg-slate-900">
+        <div class="absolute inset-0 opacity-20">
+            <!-- Patrón de fondo abstracto -->
+            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-indigo-500/20 text-indigo-300 text-sm font-semibold mb-4 tracking-wider uppercase">Revolución Educativa</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                Alfabetización en IA:<br><span class="gradient-text">Antes del Kindergarten</span>
+            </h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto mb-10">
+                ¿Por qué esperar a la primaria? La comprensión de la inteligencia artificial debe comenzar cuando los niños aún están descubriendo el mundo.
+            </p>
+            <a href="#problema" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-8 rounded-lg transition-colors inline-block">Descubrir por qué</a>
+        </div>
+    </header>
+
+    <!-- El Problema: El Mito de la Caja Negra -->
+    <section id="problema" class="py-24 container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-6">El mito de la <span class="text-indigo-600">"Caja Negra"</span></h2>
+                <p class="text-lg text-slate-600 mb-6">
+                    Los niños pequeños ya están rodeados de IA: desde las recomendaciones de YouTube Kids hasta los asistentes de voz como Alexa. Sin embargo, a menudo la ven como algo "mágico".
+                </p>
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-indigo-500">
+                    <p class="italic text-slate-700">"Si no les enseñamos cómo funcionan estas herramientas, crecerán aceptando pasivamente decisiones algorítmicas sin cuestionarlas."</p>
+                </div>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <div class="bg-indigo-100 p-8 rounded-2xl flex flex-col items-center text-center">
+                    <span class="text-3xl mb-2">🤖</span>
+                    <span class="font-bold text-indigo-900">Asistentes de Voz</span>
+                </div>
+                <div class="bg-purple-100 p-8 rounded-2xl mt-8 flex flex-col items-center text-center">
+                    <span class="text-3xl mb-2">📱</span>
+                    <span class="font-bold text-purple-900">Algoritmos de Video</span>
+                </div>
+                <div class="bg-pink-100 p-8 rounded-2xl flex flex-col items-center text-center">
+                    <span class="text-3xl mb-2">🎨</span>
+                    <span class="font-bold text-pink-900">Filtros de Imagen</span>
+                </div>
+                <div class="bg-blue-100 p-8 rounded-2xl mt-8 flex flex-col items-center text-center">
+                    <span class="text-3xl mb-2">🧸</span>
+                    <span class="font-bold text-blue-900">Juguetes Inteligentes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Argumentos: Los 3 Pilares -->
+    <section class="py-24 bg-slate-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Los 3 Pilares de la Educación Temprana en IA</h2>
+                <p class="text-slate-600">Conceptos complejos adaptados para mentes en crecimiento.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm card-hover border-t-4 border-blue-500">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6 text-2xl">🧠</div>
+                    <h3 class="text-xl font-bold mb-4">Percepción vs. Inteligencia</h3>
+                    <p class="text-slate-600">Enseñar que las máquinas "perciben" datos pero no "entienden" como los humanos. Es el inicio del pensamiento crítico.</p>
+                </div>
+                <!-- Pilar 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm card-hover border-t-4 border-purple-500">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-6 text-2xl">📊</div>
+                    <h3 class="text-xl font-bold mb-4">Aprendizaje de Datos</h3>
+                    <p class="text-slate-600">Cómo las máquinas aprenden patrones. Los niños pueden clasificar objetos para entender el entrenamiento de modelos.</p>
+                </div>
+                <!-- Pilar 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm card-hover border-t-4 border-pink-500">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-6 text-2xl">⚖️</div>
+                    <h3 class="text-xl font-bold mb-4">Ética y Sesgos</h3>
+                    <p class="text-slate-600">Entender que las máquinas pueden cometer errores o ser injustas si los datos que reciben son incompletos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elemento Interactivo: Estrategias para Educadores -->
+    <section class="py-24 container mx-auto px-6">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold mb-10 text-center">¿Cómo lo enseñamos? <span class="text-indigo-600">Estrategias</span></h2>
+            
+            <div class="space-y-4">
+                <!-- Accordion Item 1 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm transition-all" onclick="toggleAccordion(this)">
+                    <button class="w-full flex justify-between items-center p-6 text-left hover:bg-slate-50">
+                        <span class="font-bold text-lg">1. Actividades "Unplugged" (Sin Pantallas)</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content px-6 pb-6 text-slate-600">
+                        Usar bloques o tarjetas físicas para representar algoritmos de clasificación. Por ejemplo, clasificar "frutas" vs "no frutas" para simular cómo una IA reconoce imágenes.
+                    </div>
+                </div>
+
+                <!-- Accordion Item 2 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm transition-all" onclick="toggleAccordion(this)">
+                    <button class="w-full flex justify-between items-center p-6 text-left hover:bg-slate-50">
+                        <span class="font-bold text-lg">2. Co-investigación con Adultos</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content px-6 pb-6 text-slate-600">
+                        Explorar juntos por qué Netflix recomienda una película específica. Fomentar preguntas como "¿Cómo sabe la tablet que me gusta esto?" en lugar de solo consumir.
+                    </div>
+                </div>
+
+                <!-- Accordion Item 3 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-sm transition-all" onclick="toggleAccordion(this)">
+                    <button class="w-full flex justify-between items-center p-6 text-left hover:bg-slate-50">
+                        <span class="font-bold text-lg">3. Alfabetización Algorítmica</span>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content px-6 pb-6 text-slate-600">
+                        Introducir el concepto de "paso a paso". Un algoritmo es como una receta: si los ingredientes (datos) están mal, el resultado final también lo estará.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusión e Implicaciones -->
+    <section class="py-24 bg-indigo-900 text-white text-center">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold mb-8 italic">"Preparar a los niños no es enseñarles a programar, sino enseñarles a vivir en un mundo donde la IA ya es parte del tejido social."</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="p-6 bg-white/10 rounded-xl">
+                    <h4 class="font-bold mb-2 text-indigo-300">Equidad</h4>
+                    <p>La alfabetización temprana previene la brecha digital antes de que se arraigue.</p>
+                </div>
+                <div class="p-6 bg-white/10 rounded-xl">
+                    <h4 class="font-bold mb-2 text-indigo-300">Agencia</h4>
+                    <p>Empodera a los niños para ser creadores y críticos, no solo consumidores.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Cita -->
+    <footer class="py-12 bg-slate-900 text-slate-400 border-t border-slate-800">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-4">Diseñado con base en el artículo de The 74.</p>
+            <div class="bg-slate-800 p-6 rounded-lg inline-block text-left text-sm max-w-2xl">
+                <p class="font-bold text-slate-200 mb-2">Referencia Bibliográfica (APA):</p>
+                <p>Mongeau, L. (2024, 4 de septiembre). *Why AI Literacy Instruction Needs to Start Before Kindergarten*. The 74. https://www.the74million.org/zero2eight/why-ai-literacy-instruction-needs-to-start-before-kindergarten</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(element) {
+            // Cierra otros abiertos si se desea (opcional)
+            const parent = element.parentElement;
+            const isOpen = element.classList.contains('accordion-active');
+            
+            // Toggle actual
+            if(isOpen) {
+                element.classList.remove('accordion-active');
+                element.querySelector('svg').style.transform = 'rotate(0deg)';
+            } else {
+                element.classList.add('accordion-active');
+                element.querySelector('svg').style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body>
+</html>
